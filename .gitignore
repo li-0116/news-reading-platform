@@ -1,8 +1,8 @@
-# Python垃圾
-.venv/
+# Python编译垃圾
 __pycache__/
 *.pyc
 *.pyo
+.venv/
 .env
 *.log
 *.db
@@ -19,8 +19,7 @@ __pycache__/
 frontend/node_modules/
 frontend/dist/
 
-# 项目临时文件
-cache/
+# 临时文件
 test_main.http
 
 # 系统文件
