@@ -1,0 +1,28 @@
+# Python垃圾
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+*.db
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# IDE垃圾
+.idea/
+.vscode/
+
+# 前端垃圾
+frontend/node_modules/
+frontend/dist/
+
+# 项目临时文件
+cache/
+test_main.http
+
+# 系统文件
+.DS_Store
+Thumbs.db
